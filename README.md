@@ -1,13 +1,7 @@
 # My Project
 
-Version: 1.1
+Version: 2.0
+项目名称：My Project
 
-Features:
-- Basic functionality
-- User login
-- User registration
-- User profile
-
-Future plans:
-- Add user settings
-- Add password recovery
+功能：
+- 用户登录
