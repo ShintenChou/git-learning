@@ -1,6 +1,6 @@
 # My Project
 
-Version: 2.0
+Version: 2.1
 项目名称：My Project
 
 介绍：
@@ -8,3 +8,5 @@ Version: 2.0
 
 功能：
 - 用户登录
+
+最大用户数：200
